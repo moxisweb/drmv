@@ -489,6 +489,7 @@ function fullMotif(m) {
       case "mysteriousshrine": mn = "Mysterious Shrine"; break;
       case "shop3": mn = "Shop 3"; break;
       case "darktruth": mn = "Dark Truth"; break;
+      case "blackknife": mn = "Black Knife (drums)"; break;
       default: mn = m;
     }
     return mn;

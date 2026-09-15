@@ -174,7 +174,7 @@
     { "data": { "id": "327", "label": "It's TV Time!", "img": "img/327.png", "notes": ["*", "(A)<br>[0:19-0:45] (Physical Challenge + Don't Forget)<br>[1:40-1:53] (Doom Board)<br>[1:53-2:32] (TV World + HEY EVERY !)", "[0:25, 0:38, 2:32-]", "[1:27-1:53, 1:59, 2:12, 2:25]"] }, "classes": ["bigshot", "Tenna", "dont", "hey"] },
     { "data": { "id": "328", "label": "Hall of Fame", "img": "img/328.png", "notes": ["[-0:03, 0:13-0:17]", "[0:03-0:10, 0:17-0:24]"] }, "classes": ["hey", "Fanfare"] },
     { "data": { "id": "329", "label": "Breath", "img": "img/329.png" }, "classes": ["motifless"] },
-    { "data": { "id": "330", "label": "Black Knife", "img": "img/330.png", "notes": ["<br>[0:25-0:53] (A)<br>[0:53-1:18] (B)", "[1:18-] (A)*"] }, "classes": ["chase", "lostgirl"] },
+    { "data": { "id": "330", "label": "Black Knife", "img": "img/330.png", "notes": ["<br>[0:25-0:53] (A)<br>[0:53-1:18] (B)", "[1:18-] (A)*"] }, "classes": ["chase", "lostgirl", "drums"] },
     { "data": { "id": "331", "label": "Crickets", "img": "img/331.png" }, "classes": ["motifless"] },
     { "data": { "id": "332", "label": "Dump", "img": "img/332.png", "notes": ["", "[0:20-]", "[0:30-] (C)"] }, "classes": ["hipshop", "hey", "holy"] },
     { "data": { "id": "333", "label": "SWORD", "img": "img/333.png", "notes": ["[0:13-0:33, etc] (A)", "[1:32-] (A)"] }, "classes": ["Tenna", "holy"] },
@@ -182,7 +182,7 @@
     { "data": { "id": "335", "label": "GLACEIR", "img": "img/335.png" }, "classes": ["motifless"] },
     { "data": { "id": "336", "label": "BIT ROOTS", "img": "img/336.png" }, "classes": ["ROOTS"] },
     { "data": { "id": "337", "label": "ERAM", "img": "img/337.png" }, "classes": ["motifless"] },
-    { "data": { "id": "338", "label": "BURNING EYES", "img": "img/338.png", "notes": ["[0:06-0:19]", "[0:19-0:45] *"] }, "classes": [ "neo", "Lancer"] },
+    { "data": { "id": "338", "label": "BURNING EYES", "img": "img/338.png", "notes": ["[0:06-0:19]", "[0:19-0:45] *"] }, "classes": [ "neo", "Lancer", "blackknife"] },
 
     { "data": { "id": "401", "label": "Old wooden rafters", "img": "img/401.png", "notes": ["[0:20-0:56] (A)"] }, "classes": ["legend"] },
     { "data": { "id": "402", "label": "Hymn", "img": "img/402.png" }, "classes": ["dont"] },
@@ -438,6 +438,7 @@
     { "data": { "source": "301", "target": "334", "motif": "Flashback" } },
     { "data": { "source": "237", "target": "336", "motif": "ROOTS" } },
     { "data": { "source": "099", "target": "338", "motif": "neo" } },
+    { "data": { "source": "330", "target": "338", "motif": "blackknife" } },
 
     { "data": { "source": "108", "target": "401", "motif": "legend" } },
     { "data": { "source": "139", "target": "402", "motif": "dont" } },
